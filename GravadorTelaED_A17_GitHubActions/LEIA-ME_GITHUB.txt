@@ -1,0 +1,25 @@
+GRAVADOR DE TELA ED - GITHUB ACTIONS
+
+PASSO A PASSO
+1. Entre no GitHub.
+2. Crie um repositório novo chamado GravadorTelaED.
+3. Extraia este ZIP no computador.
+4. Envie TODOS os arquivos e pastas extraídos para o repositório.
+5. Abra a aba "Actions".
+6. Abra "Gerar APK Android".
+7. Clique em "Run workflow".
+8. Aguarde a execução terminar.
+9. Abra a execução concluída.
+10. Em "Artifacts", baixe "GravadorTelaED-APK".
+11. Extraia o ZIP baixado.
+12. Instale o arquivo app-debug.apk no Galaxy A17.
+
+NO CELULAR
+- Autorize instalação de apps desconhecidos, se solicitado.
+- Autorize o microfone.
+- Toque em INICIAR GRAVAÇÃO.
+- Autorize a captura da tela.
+- Para terminar, volte ao app e toque em PARAR GRAVAÇÃO.
+
+O vídeo será salvo em:
+Galeria > Vídeos > GravadorTelaED
